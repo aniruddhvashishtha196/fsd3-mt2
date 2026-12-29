@@ -1,84 +1,89 @@
 # Campus Lost and Found Portal
 
-Full Stack Development MT-2 Practical project.
+## MT-2 Full Stack Development Project
 
-## Technology
-- Frontend: React.js with Vite
-- Backend: Node.js and Express.js
-- Database: MongoDB Atlas and Mongoose
-- API communication: Fetch API
+**Submitted by:** Aniruddh Vashishtha  
+**College:** ABES Engineering College  
+**Branch:** Computer Science and Engineering  
+**Section:** CSE 13  
+**Roll Number:** 2500320100196
 
-## Features
-- Dashboard statistics: total reports, lost, found, open and returned items
-- Create lost/found item reports
-- Browse all reports
-- Search by item name
-- Filter by report type, category and status
-- View complete item details
-- Update status to Claimed or Returned
-- Delete item reports
+---
 
-## Folder structure
-```text
-fsd3-mt2/
-├── frontend/
-└── backend/
-```
+## 1. Project Overview
 
-## Requirements
-Install Node.js (LTS) and have a MongoDB Atlas cluster available.
+The Campus Lost and Found Portal is a web-based application developed to help students report, search, and recover lost items within the college campus.
 
-## Backend setup
-1. Open a terminal in the `backend` folder.
-2. Run `npm install`.
-3. Copy `.env.example` to `.env`.
-4. Put your MongoDB connection string in `MONGO_URI`. Use database name `CampusLostFoundDB`.
-5. Run `npm run dev`.
+Students can report lost or found belongings, browse reported items, view item details, and manage item status.
 
-Backend runs at `http://localhost:5000`.
+## 2. Live Deployment Links
 
-## Frontend setup
-1. Open another terminal in the `frontend` folder.
-2. Run `npm install`.
-3. Copy `.env.example` to `.env` (optional for local defaults).
-4. Run `npm run dev`.
-5. Open the local URL printed by Vite, usually `http://localhost:5173`.
+**Frontend (Live Website):**  
+https://campus-lost-found-frontend-6jkl.onrender.com
 
-## REST API endpoints
+**Backend (Live API):**  
+https://campus-lost-found-backend-wcib.onrender.com
+
+**Deployment Platform:** Render
+
+## 3. Technologies Used
+
+### Frontend
+- React.js
+- Vite
+- HTML
+- CSS
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+
+### Deployment
+- GitHub
+- Render
+- MongoDB Atlas
+
+## 4. Main Features
+
+- Report Lost Items
+- Report Found Items
+- Browse All Items
+- View Item Details
+- Update Item Information
+- Delete Item Reports
+- Dashboard Statistics
+- MongoDB Database Integration
+
+## 5. API Endpoints
 
 | Method | Endpoint | Purpose |
 |---|---|---|
-| POST | `/api/items` | Create item report |
-| GET | `/api/items` | Get all reports; supports `search`, `reportType`, `category`, `status` query parameters |
-| GET | `/api/items/:id` | Get one report |
-| PUT | `/api/items/:id` | Update report fields or status |
-| DELETE | `/api/items/:id` | Delete report |
-| GET | `/api/dashboard` | Get dashboard statistics |
+| POST | `/api/items` | Add an item |
+| GET | `/api/items` | Get all items |
+| GET | `/api/items/:id` | Get item by ID |
+| PUT | `/api/items/:id` | Update item |
+| DELETE | `/api/items/:id` | Delete item |
+| GET | `/api/dashboard` | Dashboard statistics |
 
-## Example item JSON
-```json
-{
-  "itemName": "Black wallet",
-  "description": "Black leather wallet with student card inside",
-  "reportType": "Lost",
-  "category": "Accessories",
-  "location": "Central Library",
-  "reportDate": "2026-12-29",
-  "studentName": "Student Name",
-  "rollNumber": "Your Roll Number",
-  "contactEmail": "student@example.com"
-}
-```
+## 6. Deployment Information
 
-New item reports receive status `Open` automatically.
+The frontend is deployed as a Render Static Site.
 
-## GitHub submission
-Create a GitHub repository named `fsd3-mt2`, then push the complete project root containing both `frontend` and `backend` folders and this README.
+The backend is deployed as a Render Web Service.
 
-Do not upload `.env`, `node_modules`, database credentials, or other secrets. The backend `.gitignore` excludes `.env` and `node_modules`; keep all secrets local.
+MongoDB Atlas is used for cloud database storage.
 
-## Student
-Aniruddh Vashishtha  
-CSE : 13  
-Roll No. : 2500320100196  
-ABES Engineering College
+Environment variables are configured securely through Render. Sensitive credentials are not included in the GitHub repository.
+
+## 7. Project Objective
+
+The main objective of this project is to provide a simple and centralized platform where college students can report lost belongings and help others recover their missing items.
+
+---
+
+**Project:** Campus Lost and Found Portal  
+**Practical:** MT-2 Full Stack Development  
+**Deployment Status:** Live on Render
